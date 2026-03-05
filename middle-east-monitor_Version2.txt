@@ -1,0 +1,18 @@
+#!/bin/bash
+# Wrapper script that activates venv and runs the monitor
+# This should be placed at: ~/.local/bin/middle-east-monitor
+
+VENV_PATH="$HOME/.local/share/middle-east-monitor/venv"
+SCRIPT_PATH="$HOME/.local/bin/middle-east-monitor.py"
+
+# Activate virtual environment
+if [ -f "$VENV_PATH/bin/activate" ]; then
+    source "$VENV_PATH/bin/activate"
+else
+    echo "❌ Virtual environment not found at $VENV_PATH"
+    echo "Run: bash install.sh"
+    exit 1
+fi
+
+# Run the Python script with the venv's Python
+exec python3 "$SCRIPT_PATH" "$@"
