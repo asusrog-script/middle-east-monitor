@@ -12,7 +12,7 @@ sudo pacman -S python python-pip git
 
 ### 2. Clone or Download
 ```fish
-git clone https://github.com/yourusername/middle-east-monitor.git
+git clone https://github.com/asusrog-script/middle-east-monitor.git
 cd middle-east-monitor
 ```
 
